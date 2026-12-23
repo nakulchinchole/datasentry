@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #F5F6F2;
+  --sidebar: #173B3A;
+  --primary: #24635B;
+  --heading: #252B29;
+  --muted: #777F79;
+  --accent: #C17B55;
+  --card: #FFFFFF;
+  --border: #E3E6DF;
+  --success: #39866B;
+  --warning: #C17B55;
+  --critical: #B94B45;
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    background: var(--background);
+    color: var(--heading);
+    font-family: 'DM Sans', sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  button {
+    font-family: inherit;
+  }
+}
+
+@layer components {
+  .ds-card {
+    @apply rounded-2xl border bg-white;
+    border-color: var(--border);
+  }
+
+  .ds-muted {
+    color: var(--muted);
+  }
+
+  .ds-heading {
+    color: var(--heading);
+  }
+
+  .ds-primary {
+    background: var(--primary);
+    color: white;
+  }
+}
+
+.table-scroll::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+.table-scroll::-webkit-scrollbar-track {
+  background: #edf0eb;
+}
+
+.table-scroll::-webkit-scrollbar-thumb {
+  background: #b9c5bd;
+  border-radius: 8px;
+}
+
+.table-scroll::-webkit-scrollbar-thumb:hover {
+  background: #879b90;
+}
+
+::selection {
+  background: #d8e8df;
+  color: #173B3A;
+}
